@@ -13,5 +13,5 @@ wheels/
 .env
 .env.*
 !.env.example
-sheet.json
+*token*.json
 *google*.json
