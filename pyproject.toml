@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.11"
 dependencies = [
+    "apscheduler>=3.11.4",
     "fastmcp>=3.4.15",
     "google-api-python-client>=2.204.1",
     "google-auth>=2.63.5",
